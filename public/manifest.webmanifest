@@ -1,1 +1,1 @@
-{"name":"A.X.S STUDIO","short_name":"A.X.S STUDIO","start_url":"/","display":"standalone","background_color":"#f3f1ed","theme_color":"#171717","icons":[]}
+{"name":"A.X.S STUDIO","short_name":"A.X.S","start_url":"./","scope":"./","display":"standalone","background_color":"#f3f1ed","theme_color":"#20201f","description":"Private creative headquarters for A.X.S.","icons":[{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]}
