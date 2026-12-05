@@ -1,3 +1,4 @@
+# A.X.S STUDIO production build: compile the Vite app before publishing GitHub Pages.
 name: Build and deploy A.X.S STUDIO
 on:
   push:
