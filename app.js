@@ -1,0 +1,6 @@
+const languageSelect=document.getElementById("language");
+if(languageSelect){languageSelect.addEventListener("change",()=>{const lang=languageSelect.value;document.documentElement.lang=lang==="kr"?"ko":"en";document.querySelectorAll("[data-en][data-kr]").forEach(el=>{el.textContent=el.dataset[lang]});const email=document.getElementById("email"),password=document.getElementById("password");email.placeholder=lang==="kr"?"이메일 주소":"Email address";password.placeholder=lang==="kr"?"비밀번호":"Password";});}
+const form=document.getElementById("login-form");
+if(form){form.addEventListener("submit",event=>{event.preventDefault();const message=document.getElementById("form-message");message.textContent=document.documentElement.lang==="ko"?"인증 서비스가 아직 연결되지 않았습니다. IT 지원팀에 문의하세요.":"Authentication is not connected yet. Please contact IT Support.";});}
+const sso=document.getElementById("sso-button");
+if(sso){sso.addEventListener("click",()=>{document.getElementById("form-message").textContent=document.documentElement.lang==="ko"?"ZHYT 계정 SSO 서비스가 아직 연결되지 않았습니다.":"ZHYT Account SSO is not configured yet.";});}
