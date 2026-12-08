@@ -5,3 +5,10 @@
 @media(max-width:480px){.login-shell{padding:100px 36px 30px}.login-content h1{font-size:38px}.overview{width:calc(100% - 60px);max-width:920px;padding-top:43px}.intro h1{font-size:25px}.copy-section{font-size:16px;line-height:1.25}.hero-image{aspect-ratio:1.87;object-fit:cover}.group-image{aspect-ratio:1.38;object-fit:cover}.topbar{padding:0 18px;gap:12px}.profile-photo{width:52px;height:52px}.profile{gap:8px}.login-footer{margin-top:66px}}
 @media(max-width:360px){.login-shell{padding-left:24px;padding-right:24px}.login-content h1{font-size:34px}.korean-line{font-size:20px}.form-meta{font-size:10px}.overview{width:calc(100% - 40px)}.topbar{padding:0 12px}.profile-photo{width:44px;height:44px}}
 
+
+/* Single-page app view switching */
+[hidden]{display:none!important}
+.app-page{min-height:100vh;background:#fff}
+#login-view{min-height:100vh}
+#overview-view{min-height:100vh}
+#overview-view .topbar{position:sticky;top:0;background:#fff;z-index:6}
